@@ -2,7 +2,7 @@ package main
 
 import (
 	"context"
-	"github.com/Asphere-xyz/go-ethereum-jsonrpc/jsonrpc"
+	"github.com/w3tech/go-ethereum-jsonrpc/jsonrpc"
 	"log"
 	"net/http"
 )
