@@ -1,4 +1,4 @@
-module github.com/Asphere-xyz/go-ethereum-jsonrpc
+module github.com/w3tech/go-ethereum-jsonrpc
 
 go 1.23.10
 
